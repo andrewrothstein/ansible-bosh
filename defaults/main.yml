@@ -1,6 +1,6 @@
 ---
 # defaults file for bosh
-bosh_ver: 7.9.3
+bosh_ver: 7.11.5
 bosh_mirror: https://github.com/cloudfoundry/bosh-cli/releases/download
 
 # timeout in seconds for the download
@@ -303,3 +303,388 @@ bosh_checksums:
     linux-arm64: sha256:e4c41abf7654c85ccce663a84c087024b50587ed5ad60e445ea923d3f8033b55
     # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.3/bosh-cli-7.9.3-windows-amd64.exe
     windows-amd64: sha256:b477f7070734866ab289845f878fc540569fb5c3458adfd916b3d3b9b962c86f
+  '7.9.4':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.4/bosh-cli-7.9.4-darwin-amd64
+    darwin-amd64: sha256:7ce81910ec14f8ebec609e3469e42b2e31d01f968e1bf30713a825e1c6472c86
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.4/bosh-cli-7.9.4-darwin-arm64
+    darwin-arm64: sha256:ce784e2cfa25f0f9a76fafbfdd4b932fe42b21a7c799f80059b66a004b613a10
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.4/bosh-cli-7.9.4-linux-amd64
+    linux-amd64: sha256:b9f2120de54dfdca1214ad3054391e8871209dde53238906fde1be106caae7e5
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.4/bosh-cli-7.9.4-linux-arm64
+    linux-arm64: sha256:9a848ec367dc6254d163023e8dfe8e558d4642efc1789d43a503c0ddb3d15022
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.4/bosh-cli-7.9.4-windows-amd64.exe
+    windows-amd64: sha256:fd4bcd4ecc822a9bf98cdbb017423bd34837b2708073338ee330d2ede475a49a
+  '7.9.5':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.5/bosh-cli-7.9.5-darwin-amd64
+    darwin-amd64: sha256:a0a157bbc18cf75657374b250f2c5631925635044cdd1d5b34938e43a4a8b269
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.5/bosh-cli-7.9.5-darwin-arm64
+    darwin-arm64: sha256:48366863b5c81fd2a2e69c14acf4a13c3bd99986ff68dbd8c5d2455691e0bb18
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.5/bosh-cli-7.9.5-linux-amd64
+    linux-amd64: sha256:a34e6470810b950aad24482817d8ee587fe7ab37c7df0be4f8d9512fb002140b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.5/bosh-cli-7.9.5-linux-arm64
+    linux-arm64: sha256:70a24d3f6c1c648ce1bec89acfd19fc1fc405566e9a82fc4f12ee17080b0ff70
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.5/bosh-cli-7.9.5-windows-amd64.exe
+    windows-amd64: sha256:72ba73c2dddd01984737423f877ec97d17e43f32d5a8caec31b32d4235e4d8e3
+  '7.9.6':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.6/bosh-cli-7.9.6-darwin-amd64
+    darwin-amd64: sha256:8d71baba968c54a516ba52d88b2b588d6b0ab6e6e49a24f96de8184651a16011
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.6/bosh-cli-7.9.6-darwin-arm64
+    darwin-arm64: sha256:33c5d98b7f8a19e38ff0db97ab8115345efcef618b833b054aa4a9d72959c785
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.6/bosh-cli-7.9.6-linux-amd64
+    linux-amd64: sha256:db596057337526f384103f4cb5b88e12bea9653e9951b291acdf25e97638f26f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.6/bosh-cli-7.9.6-linux-arm64
+    linux-arm64: sha256:feedd9b92f0b2341ead2bf82ccd0bb3d66167ecb20c8783630f607f37acbfb62
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.6/bosh-cli-7.9.6-windows-amd64.exe
+    windows-amd64: sha256:c49d799f1ebc7bbaf5b02bbc41d3b4d68d7f0b5c0553444a1bcd5f3144264eda
+  '7.9.7':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.7/bosh-cli-7.9.7-darwin-amd64
+    darwin-amd64: sha256:4c22dd7a274e8aea9a51bdf0fa9680aa448017960fbb8f4e5610ae7804ac09f6
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.7/bosh-cli-7.9.7-darwin-arm64
+    darwin-arm64: sha256:e644ed9500a9a6d94b1a6dfe9ee8bf19410d5441bef4fd067ff11e2850d2fc43
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.7/bosh-cli-7.9.7-linux-amd64
+    linux-amd64: sha256:895c70b81d644a43b39233b3d0dc0aa15c8a612f0a1c66f42462b82b70c50cbe
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.7/bosh-cli-7.9.7-linux-arm64
+    linux-arm64: sha256:e84f774ab0defc6cf96953a1f3b2827d0b1585a12d911691138a8e5f33cda334
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.7/bosh-cli-7.9.7-windows-amd64.exe
+    windows-amd64: sha256:c4c9cc0a3de1c0b818e69d51a48ec9ae895ee3eace74195d48529c07e6c188d3
+  '7.9.8':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.8/bosh-cli-7.9.8-darwin-amd64
+    darwin-amd64: sha256:d4795c16bbb1cf0a41feddb1e73c0ea6dc90fe12218d8fa862fcf60507b2f4c9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.8/bosh-cli-7.9.8-darwin-arm64
+    darwin-arm64: sha256:c1c9e495cff208f9677d1478e5c37b09e42cb91383fae724f58af58d6ecc375e
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.8/bosh-cli-7.9.8-linux-amd64
+    linux-amd64: sha256:2e7384092d185a1c351f305cc12f35c8117023541d2a3c8a208eca7fbd12678f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.8/bosh-cli-7.9.8-linux-arm64
+    linux-arm64: sha256:f21d2860840e7ee002726492fc9f5e9b7ef94d452ad5cb40bcb0e732c95659ec
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.8/bosh-cli-7.9.8-windows-amd64.exe
+    windows-amd64: sha256:02142aefc95270450d7175b61d248fcf7f697316df103bef2adcf49915e7d877
+  '7.9.9':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.9/bosh-cli-7.9.9-darwin-amd64
+    darwin-amd64: sha256:45001542175a18640d2f31d79062ee64fefbf8705f3d77d26c518037eab48ca4
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.9/bosh-cli-7.9.9-darwin-arm64
+    darwin-arm64: sha256:6c3235c50389d9786ab85430b159a883079545d96a80ea26a3b813cc74c91d13
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.9/bosh-cli-7.9.9-linux-amd64
+    linux-amd64: sha256:94d46625d08d49167066732cb858d941a5e8b5b153bcec2a0ee16c09afb5d922
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.9/bosh-cli-7.9.9-linux-arm64
+    linux-arm64: sha256:a4a1cf25fb521529c428c4d3d78350ad6f6ebfdcd075dd34bb23fb1b1590ac14
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.9/bosh-cli-7.9.9-windows-amd64.exe
+    windows-amd64: sha256:e5017bb6e6178076319bd5b49266fa0a699d3c9a35dd9f452e787b4b4a93f83b
+  '7.9.10':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.10/bosh-cli-7.9.10-darwin-amd64
+    darwin-amd64: sha256:7794e5b74d6c3ae32a8f588d3dbed185b8afa12741d62b3c8b1e8e62db6c7bad
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.10/bosh-cli-7.9.10-darwin-arm64
+    darwin-arm64: sha256:2fe2b05ef0be3034f93cb7acc1bb139b1a01449736dd731e66334d09a936d29b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.10/bosh-cli-7.9.10-linux-amd64
+    linux-amd64: sha256:5663c4bf3a96f1c797dc39f4c9875eb58dc3c62c4be6e06bde063c7718623163
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.10/bosh-cli-7.9.10-linux-arm64
+    linux-arm64: sha256:ac6030dbfd10f91a74c0009b51030a1988376c04641bc52d2ca8b1df537dd719
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.10/bosh-cli-7.9.10-windows-amd64.exe
+    windows-amd64: sha256:8ffc0c461250784de954b49cdf5fa500f079114adf16e7980d9bf30267c1b4d4
+  '7.9.11':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.11/bosh-cli-7.9.11-darwin-amd64
+    darwin-amd64: sha256:134069fbed8f10600f0abefc68e8ad9bf0dc8a96f1d26a3cf7897b74b5a80975
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.11/bosh-cli-7.9.11-darwin-arm64
+    darwin-arm64: sha256:0c00dd01671533583dadc98b8fde23aaf70707640a9e5af3dadefdfb4e853242
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.11/bosh-cli-7.9.11-linux-amd64
+    linux-amd64: sha256:bb02b7c3f913f990d9765583d8e581477fbf2ea6f9416146e1b2beb58d9e5ba9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.11/bosh-cli-7.9.11-linux-arm64
+    linux-arm64: sha256:ef655bfbfb1fcbef147e00bf6a32fce97006019a37bd0b52eff7f86b6f31228f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.11/bosh-cli-7.9.11-windows-amd64.exe
+    windows-amd64: sha256:8644db3447ceae03a95564b84446ea8cafa77ac273d933163f4e5675b6303140
+  '7.9.12':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.12/bosh-cli-7.9.12-darwin-amd64
+    darwin-amd64: sha256:1cbfb0185c45c819a50dd4800c72adfaada4e8a615c99284a45b4dc0428b0985
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.12/bosh-cli-7.9.12-darwin-arm64
+    darwin-arm64: sha256:7b9fe500b9d3f05f444c69ac94764ab7428ad3613853ae6c05f18d4c47a6d2d9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.12/bosh-cli-7.9.12-linux-amd64
+    linux-amd64: sha256:3cca5d67f73463e069220f60b652a9b6201a68313ce75757bc7cd642c0300a20
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.12/bosh-cli-7.9.12-linux-arm64
+    linux-arm64: sha256:523044401ba778008420b7dccc709355f8fda9affabae33d7885109e4114f9eb
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.12/bosh-cli-7.9.12-windows-amd64.exe
+    windows-amd64: sha256:66c9b5a1dc88a6ecd92ad50ea0a82df2860a6f94662e6660a2b96f094d6e031f
+  '7.9.13':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.13/bosh-cli-7.9.13-darwin-amd64
+    darwin-amd64: sha256:2d42524e4685c0819377824138f2d2b9139a2751c187c1fd941198096b6c08d8
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.13/bosh-cli-7.9.13-darwin-arm64
+    darwin-arm64: sha256:05dfcbb9fc3e3887dd4cad00a83901a1c6a65662afafa9a3e95c9a94f5641bf7
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.13/bosh-cli-7.9.13-linux-amd64
+    linux-amd64: sha256:45a90b63565fd929b9d642c879900bc476aa29a6a8fa2d91879621acbe473c48
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.13/bosh-cli-7.9.13-linux-arm64
+    linux-arm64: sha256:3bdd4ed6e9c22a7796b6c333c97666f2d3e7f477eaa8e513ce64cf75f1a268ee
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.13/bosh-cli-7.9.13-windows-amd64.exe
+    windows-amd64: sha256:826c9a6a2f2d4a6527f4ba9220ec017e3e6edb642300b822402f5a79b5bf52b1
+  '7.9.14':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.14/bosh-cli-7.9.14-darwin-amd64
+    darwin-amd64: sha256:85dc09953177bb3c2e8f9f5ad785dce9cf4b56e48bc3fb990906985d348de695
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.14/bosh-cli-7.9.14-darwin-arm64
+    darwin-arm64: sha256:1fbf293a353cf62d24cfbad3af07d753f51517710ee03d31890fc21fb09f8273
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.14/bosh-cli-7.9.14-linux-amd64
+    linux-amd64: sha256:91900b5721d13099e704a3add0595cd56e453e98c883ac7d62a35713e389e772
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.14/bosh-cli-7.9.14-linux-arm64
+    linux-arm64: sha256:0861a0973c1cc9bfdf584914552853835ee5502e3a93ee9d4e59db83287b7ae7
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.14/bosh-cli-7.9.14-windows-amd64.exe
+    windows-amd64: sha256:5f46ec10d8eb6b8fc90d9c46589356bc1f9e5894b9b062ac1a9f816e63f6a53c
+  '7.9.15':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.15/bosh-cli-7.9.15-darwin-amd64
+    darwin-amd64: sha256:bca3224e00e4ef1f806781f59cdfbedc3250e79e0e3dbf196fd11eac8b5c9848
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.15/bosh-cli-7.9.15-darwin-arm64
+    darwin-arm64: sha256:aa82d40e1b4513808dc284e0024dbba43e4b181d41a5ad75cc44a971e48857c4
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.15/bosh-cli-7.9.15-linux-amd64
+    linux-amd64: sha256:f873260b221fa3d88e8a396df94d7382447c4f163edba483a1343d063582202b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.15/bosh-cli-7.9.15-linux-arm64
+    linux-arm64: sha256:83a00924661f91002ed441a83ede351ca4813f75e8bc8e8c1e9d34d689afcc84
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.15/bosh-cli-7.9.15-windows-amd64.exe
+    windows-amd64: sha256:ffaa9128c47f3941198760473e427bf120aaeb513c06a244c39b28ca7d423e45
+  '7.9.16':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.16/bosh-cli-7.9.16-darwin-amd64
+    darwin-amd64: sha256:95774d5a6d0a617f1737c76cd8f4adb97a2d565bc58007780ce867a0b3ea48a9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.16/bosh-cli-7.9.16-darwin-arm64
+    darwin-arm64: sha256:4be05e18e2d4185815aba6693e7c49ba1a32f328e0a832e17f0433d995540f20
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.16/bosh-cli-7.9.16-linux-amd64
+    linux-amd64: sha256:4b605e8d6325b417aa8dcfb14af0ec72036f9f361d0cd0cc0c4fab81af0a3afa
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.16/bosh-cli-7.9.16-linux-arm64
+    linux-arm64: sha256:776d8d5ce0c2bb2701351c38c52891c0cc96ba376ebfb2c2576f56baa418aaa5
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.16/bosh-cli-7.9.16-windows-amd64.exe
+    windows-amd64: sha256:2643ca083e5b07469399e301dc4335fcb9a4a651d94f45c7466d3cd376684dae
+  '7.9.17':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.17/bosh-cli-7.9.17-darwin-amd64
+    darwin-amd64: sha256:cda5e2f3d80420b49b219ab55704267280bcbbf2437d172aa28562117104a182
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.17/bosh-cli-7.9.17-darwin-arm64
+    darwin-arm64: sha256:265bbac5e318969945c142407c57efcb19b8f9bd91fa6bea3b29e977e9523a3d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.17/bosh-cli-7.9.17-linux-amd64
+    linux-amd64: sha256:2d76c4fd7ae72d4d9e798a9cbf3934d04190e94698eef7a5c060185a40f63c3c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.17/bosh-cli-7.9.17-linux-arm64
+    linux-arm64: sha256:34c97d8801891b595761ba06920d0c703c28467dec2588713e991b46315d3747
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.17/bosh-cli-7.9.17-windows-amd64.exe
+    windows-amd64: sha256:bb9e6e30b5d4061046bbd6f3d24c4488ee15ac18a16678562099d7110dd687b0
+  '7.9.18':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.18/bosh-cli-7.9.18-darwin-amd64
+    darwin-amd64: sha256:b6dede248103f262e7ef8f69661b3b75e8b224973e25735a51543762acd7fc02
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.18/bosh-cli-7.9.18-darwin-arm64
+    darwin-arm64: sha256:275914d5022baeed33dcfc78e7a3ecd2f9f83df4a37404fe4125d1eb748fc46f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.18/bosh-cli-7.9.18-linux-amd64
+    linux-amd64: sha256:2c3426d517a27d421a24d24b116a780f688ce63773cb08d1475d3d6adb2b8a4f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.18/bosh-cli-7.9.18-linux-arm64
+    linux-arm64: sha256:082aa2eb434218512a40611b4fdaf8cb11df9a40d454e753476d37334283ff97
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.18/bosh-cli-7.9.18-windows-amd64.exe
+    windows-amd64: sha256:9d62fa74ba6fc80c64b4ec3412027406bef29e2d58e742063ceecf1672a2323e
+  '7.9.19':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.19/bosh-cli-7.9.19-darwin-amd64
+    darwin-amd64: sha256:4a34c7010618c0aa5aa9a2018e6277bd43525632a2c7fc26461b2219d1b22606
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.19/bosh-cli-7.9.19-darwin-arm64
+    darwin-arm64: sha256:0b678690ab5e23db749817809cedbb5d804c9d8ad31f61805b045c8be0832c0d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.19/bosh-cli-7.9.19-linux-amd64
+    linux-amd64: sha256:fa05c91fd3d1a2969b74c00765a4eb06ac55ef49678067844e925138785ddc72
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.19/bosh-cli-7.9.19-linux-arm64
+    linux-arm64: sha256:8e4bc47164179f9aa3d6f58fd50e8e36019236daf2cc9b65caadf399fa5d3629
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.9.19/bosh-cli-7.9.19-windows-amd64.exe
+    windows-amd64: sha256:435bd1704e65db993827f2e6e89f456388b8b0b88eb658f5f752d5f2b348867a
+  '7.10.0':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.0/bosh-cli-7.10.0-darwin-amd64
+    darwin-amd64: sha256:a408db7e3577cf5c775a70df5d6e66e974a8797ccb8961f07f358b04cb978df6
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.0/bosh-cli-7.10.0-darwin-arm64
+    darwin-arm64: sha256:7d543768cca9a4d9da94e9de5434774c63ae2c4a8cf372cb63f1d8012aa156b6
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.0/bosh-cli-7.10.0-linux-amd64
+    linux-amd64: sha256:5118551ddbc7cd1c266d5cfd21a2082821f4aa51f985f7a623c76e12faa4c445
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.0/bosh-cli-7.10.0-linux-arm64
+    linux-arm64: sha256:9ccf023e71ad403024155f6a076b4aa9802a1d11ae31be352c49eaf4e807f128
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.0/bosh-cli-7.10.0-windows-amd64.exe
+    windows-amd64: sha256:e12aa858a9b0afd86e85c139f3ec1d0f12708bc402921140ac2a322c7b6e08ce
+  '7.10.1':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.1/bosh-cli-7.10.1-darwin-amd64
+    darwin-amd64: sha256:5e67600faf2b9a26038d696d48d341697be1c003696184048414130e451ce66d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.1/bosh-cli-7.10.1-darwin-arm64
+    darwin-arm64: sha256:fc698f487e0a83b84bf02ccaefd9d145ecd3e9102fc5ab1d9399c34e1a1e7d92
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.1/bosh-cli-7.10.1-linux-amd64
+    linux-amd64: sha256:798bb0b2e36890e77aa823d1fb05c9a2abd6ec18045016ee748f6c81d180f51c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.1/bosh-cli-7.10.1-linux-arm64
+    linux-arm64: sha256:535ab9562133de8181bd32056932404a00c4f640218373d6b20920b9c006226c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.1/bosh-cli-7.10.1-windows-amd64.exe
+    windows-amd64: sha256:1efb9916cb8d44262b94b54a5c7ba480e221a1bf2e417fd6e088b6908acaf286
+  '7.10.2':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.2/bosh-cli-7.10.2-darwin-amd64
+    darwin-amd64: sha256:5c9df7a7127690bf7320508a1110b010a9a7db5124da101f02efef914e4295e7
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.2/bosh-cli-7.10.2-darwin-arm64
+    darwin-arm64: sha256:285f9d01c3c4eeb49ef7756972dd27ec85f9198f8344f9cc62add7c604feecf0
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.2/bosh-cli-7.10.2-linux-amd64
+    linux-amd64: sha256:d9a52693994bdefc2fc73f1fe16042ffed48c6931308c6a9ae3520413d73065c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.2/bosh-cli-7.10.2-linux-arm64
+    linux-arm64: sha256:6ad843ca6725b7c50c1d2797a468c3911e192b98fa0ecf58402800d93697ca14
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.2/bosh-cli-7.10.2-windows-amd64.exe
+    windows-amd64: sha256:559b86ecd95fb1fe5dfc81280d4f42f9be811e128444bbbb228d5d9b45743747
+  '7.10.3':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.3/bosh-cli-7.10.3-darwin-amd64
+    darwin-amd64: sha256:b906777c06b99f4167df11767140d2c0acaf358771bead0c0709ed2cfc7ba56c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.3/bosh-cli-7.10.3-darwin-arm64
+    darwin-arm64: sha256:63b7bb9d5532b32ca91cf3a0cc08203c8513b449165beaca1415097032137e2f
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.3/bosh-cli-7.10.3-linux-amd64
+    linux-amd64: sha256:b3dddccb69e9f9de4f3f21c9c18aa748c647bb0e01aeb44c2edbb27afcd0ef57
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.3/bosh-cli-7.10.3-linux-arm64
+    linux-arm64: sha256:3f99829ed758849fb336433c1950f5bb0cdfca7869c1692a959d4ac8aecd5b8b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.3/bosh-cli-7.10.3-windows-amd64.exe
+    windows-amd64: sha256:9fb830123f67ba262231eaf316b22ef757c1eba86b900b825daa68963e86cb56
+  '7.10.4':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.4/bosh-cli-7.10.4-darwin-amd64
+    darwin-amd64: sha256:136f580dac1f9b31d452543bce17ac9dcafc9dc2095aa01d60bae05ec2a7fa76
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.4/bosh-cli-7.10.4-darwin-arm64
+    darwin-arm64: sha256:1a1a84b1cac8b67820532ecce669ac6fc55ed838d73adb21003f6a6871e2299c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.4/bosh-cli-7.10.4-linux-amd64
+    linux-amd64: sha256:c4f1187d615daa8ef4543bc6f87cba6623200062bcd521c5977119dcfe6d4740
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.4/bosh-cli-7.10.4-linux-arm64
+    linux-arm64: sha256:e3c9ff5ccb381680ea8c237cb29895d765de8254260d53c4a25592eace3a5835
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.4/bosh-cli-7.10.4-windows-amd64.exe
+    windows-amd64: sha256:61b9ee93344080cf43b2f4212046cfc1bb2011f8ebf35b829687ea4efdc6bcd7
+  '7.10.5':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.5/bosh-cli-7.10.5-darwin-amd64
+    darwin-amd64: sha256:65679d3b5d47003fe1d7d959efa6ed033b1c8dea8fc2d550276ff624530dc4bf
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.5/bosh-cli-7.10.5-darwin-arm64
+    darwin-arm64: sha256:0b031344a86628f4ccbbdd5f2a4b49cec747332349b863610b7e904536e70a83
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.5/bosh-cli-7.10.5-linux-amd64
+    linux-amd64: sha256:e9847375ba5397589e7b070305defc70321ad0e62d18b67a70a330efcab6e526
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.5/bosh-cli-7.10.5-linux-arm64
+    linux-arm64: sha256:2a16bf201ce979743c305a6a4f3616ce7e6bd683437084116a03263988afb0ad
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.5/bosh-cli-7.10.5-windows-amd64.exe
+    windows-amd64: sha256:e38ccc6d7f1911bb390b677fac5f6f196207cd1c74eba0a261f23b36558bd691
+  '7.10.6':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.6/bosh-cli-7.10.6-darwin-amd64
+    darwin-amd64: sha256:a6f4bd831e5508e26f287051806ead4b11c3021ff147ad15b5c8d2e37fc00039
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.6/bosh-cli-7.10.6-darwin-arm64
+    darwin-arm64: sha256:d5ad0704ea01b8d43e553cc4cad42b5023b532178b6369957c81d5e8d623bce5
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.6/bosh-cli-7.10.6-linux-amd64
+    linux-amd64: sha256:5a37b97085ad2656984a4ec15d051b4e0ebd3262a9f55d844daf01b46b90f268
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.6/bosh-cli-7.10.6-linux-arm64
+    linux-arm64: sha256:25e10047e234247408437c8161f751d2bb1ac65d33fdbd6d26c75661dfc4dfca
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.6/bosh-cli-7.10.6-windows-amd64.exe
+    windows-amd64: sha256:76bbc65f272a45f5cf6875f80c4e10814f5091c26f9325eae9d37593b93ed5a5
+  '7.10.7':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.7/bosh-cli-7.10.7-darwin-amd64
+    darwin-amd64: sha256:7d88011540c33370a1fe1b2c3bf759c432fd6c3fbee0dac7cef58abe0c4117f4
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.7/bosh-cli-7.10.7-darwin-arm64
+    darwin-arm64: sha256:320d532d97930514116e5cccc157f61b549e079327030324fcc590a195e7a5ec
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.7/bosh-cli-7.10.7-linux-amd64
+    linux-amd64: sha256:ed73153e899f6c8bc0280c3e747ef7718a0d07066707acfb5de93abeee29600a
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.7/bosh-cli-7.10.7-linux-arm64
+    linux-arm64: sha256:11d6d134a7c94b7e36758e0776225c7f91076a95aa2bc7268d62c40347ab8cc5
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.7/bosh-cli-7.10.7-windows-amd64.exe
+    windows-amd64: sha256:287fbc5efa168d87e7fd4b274eb4f2110c2174e4ee268c0fcb05366f8dd70609
+  '7.10.8':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.8/bosh-cli-7.10.8-darwin-amd64
+    darwin-amd64: sha256:6cfe0a837379afdfe60208d165dd4ba2795a6c5642a9184a79cc31ec4f7a061d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.8/bosh-cli-7.10.8-darwin-arm64
+    darwin-arm64: sha256:2e7922427d20c6387d42d2ab22ce252fb044c4a4b006f8247af77a20a8708789
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.8/bosh-cli-7.10.8-linux-amd64
+    linux-amd64: sha256:99a597324753fe4efa55fb8b0d9a5f9093e802e4f6b751a75d8b5fa910ef05d9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.8/bosh-cli-7.10.8-linux-arm64
+    linux-arm64: sha256:f103be54d536f1ca8ac29f0de55b4ea44bcac6180803f32954455f5f5190e9e4
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.8/bosh-cli-7.10.8-windows-amd64.exe
+    windows-amd64: sha256:1f008ca9737679195045fdb3950dfda3c0b4bbcd5f5487dc96ad66b11aba5e37
+  '7.10.9':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.9/bosh-cli-7.10.9-darwin-amd64
+    darwin-amd64: sha256:d9a30adacb93691fa7327db4c8041a400b085810217121a63ea65a9de5b33331
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.9/bosh-cli-7.10.9-darwin-arm64
+    darwin-arm64: sha256:be3035f031d770ebe7adfe73179ace2bfbe9ee5752de5766f2d978c201bcdf9b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.9/bosh-cli-7.10.9-linux-amd64
+    linux-amd64: sha256:b06db2e0ad45c1c24d90726c2e83011b025d5fe5c3dabb9d8af8f87db1f2a89c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.9/bosh-cli-7.10.9-linux-arm64
+    linux-arm64: sha256:baae83a0a6d8f1aa624cbeccf4cb22fdb539967c8646ccf66fe3913ff1c33432
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.9/bosh-cli-7.10.9-windows-amd64.exe
+    windows-amd64: sha256:c0a3596bfe3df74d1bcb949ccb2120990325b4508798d5a8bb2cbb6e873894e4
+  '7.10.10':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.10/bosh-cli-7.10.10-darwin-amd64
+    darwin-amd64: sha256:e5ffc9d4fc79347cacd4c2cdcea324de96ef69fa66da2b3a9dd5f68abb9e603d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.10/bosh-cli-7.10.10-darwin-arm64
+    darwin-arm64: sha256:b7ab8478d55e8145bb5c9789d1fed41ab1d1d4329b5a334155e90428d4986385
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.10/bosh-cli-7.10.10-linux-amd64
+    linux-amd64: sha256:ff092e567f6b6b41cbcaf8b4065eb2bae29a7463f537bd99ae6424c0d93291c9
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.10/bosh-cli-7.10.10-linux-arm64
+    linux-arm64: sha256:e63160a0272861c10a20c57f26a98662225d56306698ca349804b300eb7460ca
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.10/bosh-cli-7.10.10-windows-amd64.exe
+    windows-amd64: sha256:da1449de1f9601dfc9bcb2b122ea4a99ef269e151fa88400664f3cf27cb73de2
+  '7.10.11':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.11/bosh-cli-7.10.11-darwin-amd64
+    darwin-amd64: sha256:319cf1382eeb8c164db8f7920990aa986ef4d4a36115b78fda6483c3b056ddac
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.11/bosh-cli-7.10.11-darwin-arm64
+    darwin-arm64: sha256:c9b7155e30184d60da5190022d5b2a01347a1217ff4b3ada24aa41223eed7914
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.11/bosh-cli-7.10.11-linux-amd64
+    linux-amd64: sha256:0c96400fcab5cb0e274264291df6ed8fe973f1146be0d086a82389939243a2eb
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.11/bosh-cli-7.10.11-linux-arm64
+    linux-arm64: sha256:dd08212d010d406f9d5ac913d54bbdedad62c207f9d382f1d44f9c8097835565
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.11/bosh-cli-7.10.11-windows-amd64.exe
+    windows-amd64: sha256:ccb1bc640adf00eeda14ec66dd45faa0d8d90b565d8212f01cdaf177e38d3ce6
+  '7.10.12':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.12/bosh-cli-7.10.12-darwin-amd64
+    darwin-amd64: sha256:d01b607d4a6c77aeb94273a2a15fbad6bd9c03cd2b56ff832fb9eec192d8b474
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.12/bosh-cli-7.10.12-darwin-arm64
+    darwin-arm64: sha256:703561628a68f6d2831ee787f7e0c4f8f6144bc322f1fb5bd64b0612f2e66ec4
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.12/bosh-cli-7.10.12-linux-amd64
+    linux-amd64: sha256:db65e5d9f54b18c7f41a40157e5734559dec05ce47a0cf167622fcaabb75f498
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.12/bosh-cli-7.10.12-linux-arm64
+    linux-arm64: sha256:237d28a0d5291fcbd5c488241fb0a01ccc4accfd7c171f6b33bfe7cb8c69cf4a
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.10.12/bosh-cli-7.10.12-windows-amd64.exe
+    windows-amd64: sha256:086a76709ade4497d7d8c97096848ba6b111c70cf7862d2b972221907ecf669b
+  '7.11.0':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.0/bosh-cli-7.11.0-darwin-amd64
+    darwin-amd64: sha256:8009b62d71b179be64a589585cd387fed2b05c6bc5b0c79a262a239a25d4b7f2
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.0/bosh-cli-7.11.0-darwin-arm64
+    darwin-arm64: sha256:f90301c8cb314b9e52ceff2783a77b3b1615a886510bdcf269b65e09b4be32ff
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.0/bosh-cli-7.11.0-linux-amd64
+    linux-amd64: sha256:3ad84c3967672070b7f70f91f8da76abcbb604d588787b4f98457338cc9fc8d2
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.0/bosh-cli-7.11.0-linux-arm64
+    linux-arm64: sha256:f248a4f35551cdf9d3809cc4f6bd43813449967c367ad170d36a65b31b98882b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.0/bosh-cli-7.11.0-windows-amd64.exe
+    windows-amd64: sha256:fe53f8fe95116103d11247a171035a345bf75b92de50e1e26c21e9a728e059fa
+  '7.11.1':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.1/bosh-cli-7.11.1-darwin-amd64
+    darwin-amd64: sha256:bf58d258aeda0091ab69ff3635bcb649f6b3d8f6c37cb503a7437ade1938f424
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.1/bosh-cli-7.11.1-darwin-arm64
+    darwin-arm64: sha256:959aaf6cc8aa1eb79ac4cb95a084066e4639fb3a7cfc727fc391703b0eef062d
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.1/bosh-cli-7.11.1-linux-amd64
+    linux-amd64: sha256:91dfeff2b222eadadbd9a17bf074bf5ece36d39c9b4f592a3b4f3c1f57534df2
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.1/bosh-cli-7.11.1-linux-arm64
+    linux-arm64: sha256:f9cfa838d46fc7319413118d0be5a48b92816ceaa508365e48cbe89369646d68
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.1/bosh-cli-7.11.1-windows-amd64.exe
+    windows-amd64: sha256:5e04ac004e267f5024f0bb9d1cc7e2f8f220ac81d4a4f4db02eead2b2f2d8dc7
+  '7.11.2':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.2/bosh-cli-7.11.2-darwin-amd64
+    darwin-amd64: sha256:8cb580e28cc5e65b8f116140f1893f78551b67ca5e34d75023e0f995a5efeb64
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.2/bosh-cli-7.11.2-darwin-arm64
+    darwin-arm64: sha256:88af9049d3f3fd1b4baf3d45400a766b717e21ed794bf1608ce88cc6b74e1c1e
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.2/bosh-cli-7.11.2-linux-amd64
+    linux-amd64: sha256:839a92403901639e0e1f3130e4138c912bfd217bd1579277048fcd6bf5dee28c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.2/bosh-cli-7.11.2-linux-arm64
+    linux-arm64: sha256:f3b62b9abc8e376615e52cae8c743c140b0de1ca8e510dcaf3291c730d14d40b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.2/bosh-cli-7.11.2-windows-amd64.exe
+    windows-amd64: sha256:1f7c028ba0e980e3939d3911d41ba6c6d0cb13a96242e70d22fca12a1e341df0
+  '7.11.3':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.3/bosh-cli-7.11.3-darwin-amd64
+    darwin-amd64: sha256:cc75902e18c1b6a1edac24b952db7293452caf01002e5d2521616dc9b13e7648
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.3/bosh-cli-7.11.3-darwin-arm64
+    darwin-arm64: sha256:095e1b523395485d279f1a1f6eb919bef26e9adc778df35d647d99515be9e1dd
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.3/bosh-cli-7.11.3-linux-amd64
+    linux-amd64: sha256:e2f56ddb71605ee08712e90910844bcbfc12ea37fab0af0850b124441d2861ab
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.3/bosh-cli-7.11.3-linux-arm64
+    linux-arm64: sha256:f1e7bca7a2bf6f4ec8426dbb7d42d535e89413970f4aaa86b798130fc6160194
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.3/bosh-cli-7.11.3-windows-amd64.exe
+    windows-amd64: sha256:875a07b9e3f131280ae0b0f76a6f557f65278e651737de1d59a2584d43f2c0c9
+  '7.11.4':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-darwin-amd64
+    darwin-amd64: sha256:cfa0aa6db477daf5546fdbf8f61ee6a0317c85da60385d2f763c98749821aa26
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-darwin-arm64
+    darwin-arm64: sha256:1f9dc69b29596679734563068f6ba06c53c480b7e0f20426313714a2eea187fb
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-linux-amd64
+    linux-amd64: sha256:e4cf796a3a8ed9b19110b0ac43e90add0f8f659230d8cfa89fe235f417069465
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-linux-arm64
+    linux-arm64: sha256:c25f8817115aeadc33f7e07faed2d48447d989e86b19e6cf03725e232109a050
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.4/bosh-cli-7.11.4-windows-amd64.exe
+    windows-amd64: sha256:469114531f9c7ffbf2d63ba8767bfee3826def89f22789048843ee18fe4652be
+  '7.11.5':
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-darwin-amd64
+    darwin-amd64: sha256:fbbc59e47e1e9e9bdda46f0d9e28fcc6049736f280c0665a287057299305d69b
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-darwin-arm64
+    darwin-arm64: sha256:1b73ae183a4289ca13c4049d806388e04fcce222f4555bbd84c180b95c9ae904
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-linux-amd64
+    linux-amd64: sha256:9caf99f34b3a96db21ce75905659c7265fe15784553d1a66bd111675ab8f30e3
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-linux-arm64
+    linux-arm64: sha256:647c6fc668eccf53edb755669eb5c389212ba48f919353f44619d1392d4c9d7c
+    # https://github.com/cloudfoundry/bosh-cli/releases/download/v7.11.5/bosh-cli-7.11.5-windows-amd64.exe
+    windows-amd64: sha256:cbffca6d95737d5b72ac01a4458970720c7896df79910b0cd2f748651e51e27e
